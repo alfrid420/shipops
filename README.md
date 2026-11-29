@@ -6,7 +6,7 @@ It watches every live service with real health checks, tracks real
 releases from GitHub, and runs deployment pipelines — with the simulated
 parts labelled honestly.
 
-**Live demo:** LIVE_DEMO_URL_HERE (press "Launch live demo")
+**Live demo:** https://shipops.vercel.app (press "Launch live demo")
 
 ## What is real here — and what is simulated
 
